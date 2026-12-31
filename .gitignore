@@ -1,0 +1,16 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Firebase local cache
+.firebase/
+
+# TypeScript build cache
+tsconfig.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
